@@ -78,7 +78,7 @@
                       stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Mode & Accessoires</h1>
-            <p>18 winkels</p>
+            <p data-category-count="1">18 winkels</p>
         </a>
         <a id="shop-button-2" href="/winkels?category=2">
             <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -89,7 +89,7 @@
                       stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Eten & Drinken</h1>
-            <p>12 winkels</p>
+            <p data-category-count="2">12 winkels</p>
         </a>
         <a id="shop-button-3" href="/winkels?category=3">
             <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -100,7 +100,7 @@
                       stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Supermarkten</h1>
-            <p>3 winkels</p>
+            <p data-category-count="3">3 winkels</p>
         </a>
         <a id="shop-button-4" href="/winkels?category=4">
             <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -108,7 +108,7 @@
                       stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Electronica</h1>
-            <p>5 winkels</p>
+            <p data-category-count="4">5 winkels</p>
         </a>
         <a id="shop-button-5" href="/winkels?category=5">
             <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -118,7 +118,7 @@
                       stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Wonen & Lifestyle</h1>
-            <p>8 winkels</p>
+            <p data-category-count="5">8 winkels</p>
         </a>
         <a id="shop-button-6" href="/winkels?category=6">
             <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -129,7 +129,7 @@
                 <path d="M12 4V8" stroke="#1E2939" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <h1>Restaurants</h1>
-            <p>6 winkels</p>
+            <p data-category-count="6">6 winkels</p>
         </a>
 
 
@@ -362,5 +362,6 @@
 </div>
 
 <?php require_once __DIR__ . '/../component/footer.php'; ?>
+<script src="/public/js_public/home.js" defer></script>
 </body>
 </html>

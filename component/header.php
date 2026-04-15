@@ -15,7 +15,17 @@
         <a href="/home" aria-label="Ga naar home"><?php include __DIR__ . '/logo_header.php'; ?></a>
     </div>
 
-    <div class="header-right"></div>
+    <div class="header-right">
+        <?php
+        require_once __DIR__ . '/../services/Auth.php';
+        if (Auth::isLoggedIn()):
+        ?>
+            <div class="user-info">
+                <span class="username"><?php echo htmlspecialchars(Auth::getUsername()); ?></span>
+                <a href="/logout" class="logout-link">Uitloggen</a>
+            </div>
+        <?php endif; ?>
+    </div>
 </header>
 
 <div class="menu-backdrop" id="menuBackdrop" hidden></div>
@@ -55,16 +65,29 @@
         </nav>
 
         <div class="menu-bottom">
-            <div class="login">
-                <span class="login-icon" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M8 4H5C3.34315 4 2 5.34315 2 7V15C2 16.6569 3.34315 18 5 18H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M12 7L16 11L12 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M16 11H7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                    </svg>
-                </span>
-                <a href="login">Winkelier Inloggen</a>
-            </div>
+            <?php
+            require_once __DIR__ . '/../services/Auth.php';
+            if (Auth::isLoggedIn()):
+            ?>
+                <div class="user-section">
+                    <div class="user-info-menu">
+                        <p class="user-name"><?php echo htmlspecialchars(Auth::getUsername()); ?></p>
+                        <p class="user-email"><?php echo htmlspecialchars(Auth::getUser()['email']); ?></p>
+                    </div>
+                    <a href="/logout" class="logout-btn">Uitloggen</a>
+                </div>
+            <?php else: ?>
+                <div class="login">
+                    <span class="login-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 4H5C3.34315 4 2 5.34315 2 7V15C2 16.6569 3.34315 18 5 18H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 7L16 11L12 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 11H7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <a href="/login">Winkelier Inloggen</a>
+                </div>
+            <?php endif; ?>
 
                 <div class="footer-info">
                     <div class="social">

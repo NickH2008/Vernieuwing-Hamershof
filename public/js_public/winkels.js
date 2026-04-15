@@ -5,6 +5,7 @@ let searchQuery = "";
 
 const searchInput = document.getElementById("searchInput");
 const winkelList = document.getElementById("winkelList");
+const foundElement = document.getElementById("found");
 const categoryButtons = Array.from(document.querySelectorAll("#zoek-wrapper button"));
 
 function toonWinkels(winkels) {
@@ -48,6 +49,15 @@ function setActiveCategory(category) {
     });
 }
 
+function updateFoundCount(count) {
+    if (!foundElement) {
+        return;
+    }
+
+    const winkelLabel = count === 1 ? "winkel" : "winkels";
+    foundElement.textContent = `${count} ${winkelLabel} gevonden`;
+}
+
 function renderFilteredWinkels() {
     const zoekTerm = searchQuery.trim().toLowerCase();
 
@@ -58,6 +68,7 @@ function renderFilteredWinkels() {
     });
 
     toonWinkels(gefilterd);
+    updateFoundCount(gefilterd.length);
 }
 
 async function laadWinkels() {
