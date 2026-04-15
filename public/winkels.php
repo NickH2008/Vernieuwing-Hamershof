@@ -33,7 +33,6 @@
 </div>
 <hr id="filter-line">
 
-<div id="found"></div>
 
 <ul class="grid" id="winkelList"></ul>
 
