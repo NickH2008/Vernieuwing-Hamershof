@@ -17,6 +17,24 @@ fetch("/api/get_categories")
         }
     })
     .catch(err => console.error("Fout:", err));
+//winkel search bar:
+document.getElementById('searchInput').addEventListener('input', function () {
+    const query = this.value.toLowerCase().trim();
+    const cards = document.querySelectorAll('.card-name');
+    let anyVisible = false;
+
+    cards.forEach(function (card) {
+        const name = card.textContent.toLowerCase();
+        const parentCard = card.closest('.card'); // pas aan naar jouw wrapper-element
+
+        if (name.includes(query)) {
+            parentCard.style.display = '';
+            anyVisible = true;
+        } else {
+            parentCard.style.display = 'none';
+        }
+    });
+});
 
 function toonWinkels(winkels) {
     const list = document.getElementById("winkelList");
@@ -41,6 +59,7 @@ function toonWinkels(winkels) {
                 ${logoSrc ? `<img src="${logoSrc}" class="logo-img" alt="logo van ${w.winkel_name}">` : ""}
                 <p class="card-name">${w.winkel_name}</p>
                 <span class="card-category">${catName}</span>
+                <button class="btn btn-primary btn-lg btn-block" type="button"></button>
                 ${desc ? `<p class="card-desc">${desc}</p>` : ""}
             </div>
         `;
