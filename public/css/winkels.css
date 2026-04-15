@@ -17,6 +17,10 @@
     }
 }
 
+#zoeklabel{
+    margin-left: 5rem;
+}
+
 .btn-bezoek {
     display: inline-block;
     margin-top: 12px;
