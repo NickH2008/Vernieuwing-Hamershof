@@ -8,13 +8,14 @@ main {
     max-width: 1300px;
     margin: 5rem auto 0 auto;
 }
-.map-container>div{
-    width: 100%;
-}
-.map-container>div img{
+
+.map-container img{
     width: 100%;
 }
 area{
     cursor: pointer;
     background: black;
+}
+.col-sm-4 {
+    width: 33.33333333%;
 }
