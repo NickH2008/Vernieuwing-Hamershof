@@ -70,3 +70,13 @@ INSERT INTO properties (title, slug, location, size, availability, status_class,
     '["Hoge plafonds en open zichtlijnen", "Ruime winkelvloer", "Achterruimte geschikt voor opslag of kantoor"]',
     '{"Huurprijs": "Op aanvraag", "Oppervlakte": "180 m²", "Verdieping": "Begane grond", "Parkeerplaatsen": "Gemakkelijke toegang tot entree en parkeergelegenheid"}'
 );
+
+CREATE TABLE IF NOT EXISTS winkel_openingstijden (
+                                                     id INT AUTO_INCREMENT PRIMARY KEY,
+                                                     winkel_id INT NOT NULL,
+                                                     dag VARCHAR(20) NOT NULL,
+    open_tijd TIME,
+    sluit_tijd TIME,
+    gesloten TINYINT(1) DEFAULT 0,
+    FOREIGN KEY (winkel_id) REFERENCES winkels(winkel_id) ON DELETE CASCADE
+    );
