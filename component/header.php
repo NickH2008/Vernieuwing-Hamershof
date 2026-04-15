@@ -33,10 +33,9 @@
                     </clipPath>
                 </defs>
             </svg>
-        </button>
-
+        </button>x
         <div class="menu-logo">
-            <a href="home" aria-label="Ga naar home">
+            <a href="/home" aria-label="Ga naar home">
                 <?php include __DIR__ . '/logo_menu_header.php'; ?>
             </a>
         </div>
@@ -44,14 +43,14 @@
 
         <nav class="menu-nav" aria-label="Hoofdmenu">
             <ul>
-                <li><a href="home">Home</a></li>
-                <li><a href="tehuur">Te Huur</a></li>
-                <li><a href="plattegrond">Plattegrond</a></li>
-                <li><a href="evenementen">Evenementen</a></li>
-                <li><a href="agenda">Agenda</a></li>
-                <li><a href="winkels">Winkels</a></li>
-                <li><a href="bezoekons">Bezoek ons</a></li>
-                <li><a href="contact">Contact</a></li>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/tehuur">Te Huur</a></li>
+                <li><a href="/plattegrond">Plattegrond</a></li>
+                <li><a href="/evenementen">Evenementen</a></li>
+                <li><a href="/agenda">Agenda</a></li>
+                <li><a href="/winkels">Winkels</a></li>
+                <li><a href="/bezoekons">Bezoek ons</a></li>
+                <li><a href="/contact">Contact</a></li>
             </ul>
         </nav>
 
