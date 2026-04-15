@@ -47,10 +47,9 @@
                 <li><a href="home">Home</a></li>
                 <li><a href="tehuur">Te Huur</a></li>
                 <li><a href="plattegrond">Plattegrond</a></li>
-                <li><a href="nieuws">Nieuws</a></li>
+                <li><a href="evenementen">Evenementen</a></li>
                 <li><a href="agenda">Agenda</a></li>
                 <li><a href="winkels">Winkels</a></li>
-                <li><a href="evenementen">Evenementen</a></li>
                 <li><a href="bezoekons">Bezoek ons</a></li>
                 <li><a href="contact">Contact</a></li>
             </ul>
