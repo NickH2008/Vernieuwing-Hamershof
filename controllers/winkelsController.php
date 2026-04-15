@@ -13,19 +13,20 @@ class winkelsController
         $router->get('/api/get_fotos', [$this, 'get_fotos']);
         $router->get('/winkel/{id}', [$this, 'winkel_detail']);
         $router->get('/api/get_winkel/{id}', [$this, 'get_winkel_detail']);
-        $router->post('/api/save_openingstijden', [$this, 'save_openingstijden']);
         $router->get('/api/get_openingstijden/{id}', [$this, 'get_openingstijden']);
+        $router->post('/api/save_openingstijden', [$this, 'save_openingstijden']);
         $this->db = new databaseController();
     }
 
-    public function get_openingstijden($winkel_id)
+    public function get_openingstijden($id)
     {
         header("Content-Type: application/json");
-        $sql = "SELECT * FROM winkel_openingstijden WHERE winkel_id = ? ORDER BY FIELD(dag, 'Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag')";
-        $result = $this->db->read($sql, [$winkel_id]);
+        $sql = "SELECT * FROM winkel_openingstijden 
+            WHERE winkel_id = ? 
+            ORDER BY FIELD(dag, 'Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag')";
+        $result = $this->db->read($sql, [$id]);
         echo json_encode(["status" => "success", "data" => $result]);
     }
-
     public function save_openingstijden()
     {
         header("Content-Type: application/json");
@@ -78,23 +79,26 @@ class winkelsController
 
     public function winkel_detail($id)
     {
-        $sql = "SELECT w.*, GROUP_CONCAT(wi.image_path) as fotos 
-            FROM winkels w 
-            LEFT JOIN winkel_images wi ON w.winkel_id = wi.winkel_id 
+        $sql = "SELECT w.*, wc.category_name, GROUP_CONCAT(wi.image_path) as fotos
+            FROM winkels w
+            LEFT JOIN winkel_categories wc ON w.category_id = wc.category_id
+            LEFT JOIN winkel_images wi ON w.winkel_id = wi.winkel_id
             WHERE w.winkel_id = ?
             GROUP BY w.winkel_id";
-        $winkel = $this->db->read($sql, [$id]);
+        $result = $this->db->read($sql, [$id]);
 
-        if (empty($winkel)) {
+        if (empty($result)) {
             http_response_code(404);
             echo "Winkel niet gevonden";
             return;
         }
 
-        $winkel = $winkel[0];
-        $catSql = "SELECT category_name FROM winkel_categories WHERE category_id = ?";
-        $cat = $this->db->read($catSql, [$winkel['category_id']]);
-        $winkel['category_name'] = $cat[0]['category_name'] ?? 'Onbekend';
+        $winkel = $result[0];
+
+        $tijdenSql = "SELECT * FROM winkel_openingstijden 
+                  WHERE winkel_id = ? 
+                  ORDER BY FIELD(dag, 'Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag')";
+        $openingstijden = $this->db->read($tijdenSql, [$id]);
 
         require __DIR__ . '/../public/winkel_detail.php';
     }
