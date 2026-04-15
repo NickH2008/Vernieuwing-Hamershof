@@ -163,6 +163,12 @@
                 <input type="file" name="cover_image" accept="image/*">
             </div>
         </div>
+        <div class="section">
+            <p class="section-label">Openingstijden</p>
+            <div id="openingstijden-wrapper">
+                <!-- wordt ingevuld door JS bij bestaande winkel, of standaard geladen -->
+            </div>
+        </div>
 
         <div class="section">
             <p class="section-label">Contactgegevens</p>

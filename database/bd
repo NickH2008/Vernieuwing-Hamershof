@@ -134,4 +134,14 @@ CREATE TABLE IF NOT EXISTS rental_requests (
     INDEX idx_created_at (created_at)
 ) ENGINE=InnoDB;
 
+CREATE TABLE IF NOT EXISTS winkel_openingstijden (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    winkel_id INT NOT NULL,
+    dag VARCHAR(20) NOT NULL,
+    open_tijd TIME,
+    sluit_tijd TIME,
+    gesloten TINYINT(1) DEFAULT 0,
+    FOREIGN KEY (winkel_id) REFERENCES winkels(winkel_id) ON DELETE CASCADE
+);
+
 SET SQL_MODE=@OLD_SQL_MODE;

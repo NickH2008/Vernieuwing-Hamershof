@@ -19,6 +19,16 @@ CREATE TABLE IF NOT EXISTS events (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
 
+CREATE TABLE IF NOT EXISTS winkel_openingstijden (
+                                                     id INT AUTO_INCREMENT PRIMARY KEY,
+                                                     winkel_id INT NOT NULL,
+                                                     dag VARCHAR(20) NOT NULL,
+    open_tijd TIME,
+    sluit_tijd TIME,
+    gesloten TINYINT(1) DEFAULT 0,
+    FOREIGN KEY (winkel_id) REFERENCES winkels(winkel_id) ON DELETE CASCADE
+    );
+
 -- Insert standard yearly events
 INSERT INTO events (title, slug, category, image, event_date, start_time, end_time, location, description, is_free) VALUES
 -- Pasen

@@ -13,7 +13,45 @@ class winkelsController
         $router->get('/api/get_fotos', [$this, 'get_fotos']);
         $router->get('/winkel/{id}', [$this, 'winkel_detail']);
         $router->get('/api/get_winkel/{id}', [$this, 'get_winkel_detail']);
+        $router->post('/api/save_openingstijden', [$this, 'save_openingstijden']);
+        $router->get('/api/get_openingstijden/{id}', [$this, 'get_openingstijden']);
         $this->db = new databaseController();
+    }
+
+    public function get_openingstijden($winkel_id)
+    {
+        header("Content-Type: application/json");
+        $sql = "SELECT * FROM winkel_openingstijden WHERE winkel_id = ? ORDER BY FIELD(dag, 'Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag')";
+        $result = $this->db->read($sql, [$winkel_id]);
+        echo json_encode(["status" => "success", "data" => $result]);
+    }
+
+    public function save_openingstijden()
+    {
+        header("Content-Type: application/json");
+        $data = json_decode(file_get_contents("php://input"), true);
+        $winkel_id = $data['winkel_id'] ?? null;
+        $tijden = $data['tijden'] ?? [];
+
+        if (!$winkel_id) {
+            echo json_encode(["status" => "error", "message" => "Winkel ID ontbreekt"]);
+            return;
+        }
+
+        $this->db->save("DELETE FROM winkel_openingstijden WHERE winkel_id = ?", [$winkel_id]);
+
+        foreach ($tijden as $t) {
+            $sql = "INSERT INTO winkel_openingstijden (winkel_id, dag, open_tijd, sluit_tijd, gesloten) VALUES (?, ?, ?, ?, ?)";
+            $this->db->save($sql, [
+                $winkel_id,
+                $t['dag'],
+                $t['gesloten'] ? null : $t['open'],
+                $t['gesloten'] ? null : $t['sluit'],
+                $t['gesloten'] ? 1 : 0
+            ]);
+        }
+
+        echo json_encode(["status" => "success", "message" => "Openingstijden opgeslagen"]);
     }
 
     public function get_winkel_detail($id)
@@ -27,6 +65,8 @@ class winkelsController
             WHERE w.winkel_id = ?
             GROUP BY w.winkel_id";
         $result = $this->db->read($sql, [$id]);
+        $tijdenSql = "SELECT * FROM winkel_openingstijden WHERE winkel_id = ? ORDER BY FIELD(dag, 'Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag')";
+        $openingstijden = $this->db->read($tijdenSql, [$id]);
 
         if (empty($result)) {
             echo json_encode(["status" => "error", "message" => "Niet gevonden"]);

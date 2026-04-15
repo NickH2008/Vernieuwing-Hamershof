@@ -1,0 +1,39 @@
+.detail-section-title {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+
+.detail-tijden {
+    margin-bottom: 1.5rem;
+}
+
+.tijden-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    padding: 7px 0;
+    border-bottom: 0.5px solid #e5e7eb;
+}
+
+.tijden-row:last-child { border-bottom: none; }
+
+.tijden-dag { color: #374151; }
+
+.tijden-tijd { color: #111; }
+
+.tijden-gesloten { color: #9ca3af; }
+
+.tijden-vandaag .tijden-dag,
+.tijden-vandaag .tijden-tijd {
+    font-weight: 500;
+    color: #111;
+}
+
+.tijden-vandaag {
+    background: #f9f9f7;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin: 0 -8px;
+    border-radius: 6px;
+}
