@@ -1,0 +1,154 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    background: #f7f7f5;
+    color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* MAIN */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 16px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ddddd8;
+    width: 100%;
+    max-width: 420px;
+    padding: 48px 44px;
+}
+
+.card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.card p {
+    text-align: center;
+    font-size: 13.5px;
+    color: #888;
+    margin-bottom: 36px;
+    font-weight: 300;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 7px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    border: 1px solid #d4d4ce;
+    background: #fff;
+    padding: 12px 14px;
+    font-family: 'Jost', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #1a1a1a;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #888;
+}
+
+input::placeholder {
+    color: #bbb;
+}
+
+.field {
+    margin-bottom: 22px;
+}
+
+.field-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+.field-row a {
+    font-size: 13px;
+    font-weight: 300;
+    color: #888;
+    text-decoration: none;
+}
+
+.field-row a:hover {
+    color: #1a1a1a;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 28px;
+}
+
+.remember input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    accent-color: #1a1a1a;
+    cursor: pointer;
+}
+
+.remember label {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 300;
+    color: #666;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    width: 100%;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-family: 'Jost', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #333;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 28px 16px;
+    border-top: 1px solid #e8e8e4;
+    background: #fff;
+}
+
+footer p {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: 300;
+    line-height: 1.9;
+}

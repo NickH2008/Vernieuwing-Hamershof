@@ -64,7 +64,7 @@
                         <path d="M16 11H7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                     </svg>
                 </span>
-                <a href="#">Winkelier Inloggen</a>
+                <a href="login">Winkelier Inloggen</a>
             </div>
 
                 <div class="footer-info">
