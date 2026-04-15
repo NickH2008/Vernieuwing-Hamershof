@@ -45,7 +45,6 @@
         </div>
 
     </div>
-
     <p class="footer-bottom">
         © 2026 Belangenvereniging de Hamershof - Powered By Dragon Media Group.
     </p>
