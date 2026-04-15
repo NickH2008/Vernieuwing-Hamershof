@@ -19,13 +19,9 @@
         <p>Kom langs en ontdek alles wat de Hamershof te bieden heeft</p>
     </div>
 
-    <!-- MAP -->
-    <div class="map-box">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.5">
-            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
-            <circle cx="12" cy="9" r="2.5"/>
-        </svg>
-        <span>Hamershof 1, 3833 GK Leusden</span>
+    <!-- GOOGLE MAPS EMBED -->
+    <div class="google-maps-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2634.2705433920905!2d5.427467699999999!3d52.128908700000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c645b8b821cce9%3A0x4a39a271140d0e0b!2sShopping%20Centre%20The%20Hamershof!5e1!3m2!1sen!2snl!4v1776247940980!5m2!1sen!2snl" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
 
     <!-- INFO ROW -->
