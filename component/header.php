@@ -12,7 +12,7 @@
     </div>
 
     <div class="header-center">
-        <a href="home" aria-label="Ga naar home"><?php include __DIR__ . '/logo_header.php'; ?></a>
+        <a href="/home" aria-label="Ga naar home"><?php include __DIR__ . '/logo_header.php'; ?></a>
     </div>
 
     <div class="header-right"></div>
