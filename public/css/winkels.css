@@ -7,6 +7,10 @@
     padding: 0;
 }
 
+::-webkit-scrollbar {
+    display: none;
+}
+
 #zoek-wrapper button {
     display: flex;
     align-items: center;
