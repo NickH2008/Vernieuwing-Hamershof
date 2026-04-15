@@ -5,6 +5,7 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Winkels</title>
     <link rel="stylesheet" href="/public/css/main.css">
     <link rel="stylesheet" href="/public/css/header.css">
     <link rel="stylesheet" href="/public/css/footer.css">
@@ -21,8 +22,9 @@
 <br>
 <br>
 
-<a href="/admin/admin.php">admin</a>
+<a href="/admin/admin.php" aria-label="Open admin pagina">Admin</a>
 <h1>hoi</h1>
+<label for="searchInput">Zoek een winkel</label>
 <input type="text" id="searchInput" placeholder="Zoek een winkel">
 <div id="zoek-wrapper">
     <button data-category="all">alle winkels</button>
@@ -42,5 +44,5 @@
 <?php include_once __DIR__ . '/../component/footer.php'; ?>
 
 </body>
-<script src="../public/js_public/winkels.js"></script>
+<script src="/public/js_public/winkels.js"></script>
 </html>

@@ -105,7 +105,6 @@ class winkelsController
 
     public function index()
     {
-        echo "Debug: winkelsController index called\n";
         require __DIR__ . '/../public/winkels.php';
     }
     public function create()
