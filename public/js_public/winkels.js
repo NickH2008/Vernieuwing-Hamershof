@@ -1,44 +1,18 @@
 const categoryMap = {};
 let alleWinkels = [];
+let selectedCategory = new URLSearchParams(window.location.search).get("category") || "all";
+let searchQuery = "";
 
-fetch("/api/get_categories")
-    .then(r => r.json())
-    .then(d => {
-        if (d.status === "success" && d.data) {
-            d.data.forEach(c => categoryMap[c.category_id] = c.category_name);
-        }
-        return fetch("/api/get_winkels");
-    })
-    .then(r => r.json())
-    .then(d => {
-        if (d.status === "success" && d.data) {
-            alleWinkels = d.data;
-            toonWinkels(alleWinkels);
-        }
-    })
-    .catch(err => console.error("Fout:", err));
-//winkel search bar:
-document.getElementById('searchInput').addEventListener('input', function () {
-    const query = this.value.toLowerCase().trim();
-    const cards = document.querySelectorAll('.card-name');
-    let anyVisible = false;
-
-    cards.forEach(function (card) {
-        const name = card.textContent.toLowerCase();
-        const parentCard = card.closest('.card'); // pas aan naar jouw wrapper-element
-
-        if (name.includes(query)) {
-            parentCard.style.display = '';
-            anyVisible = true;
-        } else {
-            parentCard.style.display = 'none';
-        }
-    });
-});
+const searchInput = document.getElementById("searchInput");
+const winkelList = document.getElementById("winkelList");
+const categoryButtons = Array.from(document.querySelectorAll("#zoek-wrapper button"));
 
 function toonWinkels(winkels) {
-    const list = document.getElementById("winkelList");
-    list.innerHTML = '';
+    if (!winkelList) {
+        return;
+    }
+
+    winkelList.innerHTML = "";
 
     winkels.forEach(w => {
         const li = document.createElement("li");
@@ -64,22 +38,71 @@ function toonWinkels(winkels) {
     </div>
 `;
 
-        list.appendChild(li);
+        winkelList.appendChild(li);
     });
 }
 
-document.querySelectorAll("#zoek-wrapper button").forEach(btn => {
-    btn.addEventListener("click", function () {
-        const cat = this.dataset.category;
+function setActiveCategory(category) {
+    categoryButtons.forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.category === category);
+    });
+}
 
-        document.querySelectorAll("#zoek-wrapper button").forEach(b => b.classList.remove("active"));
-        this.classList.add("active");
+function renderFilteredWinkels() {
+    const zoekTerm = searchQuery.trim().toLowerCase();
 
-        if (cat === "all") {
-            toonWinkels(alleWinkels);
-        } else {
-            const gefilterd = alleWinkels.filter(w => String(w.category_id) === cat);
-            toonWinkels(gefilterd);
+    const gefilterd = alleWinkels.filter(w => {
+        const categoryMatch = selectedCategory === "all" || String(w.category_id) === selectedCategory;
+        const searchMatch = !zoekTerm || String(w.winkel_name || "").toLowerCase().includes(zoekTerm);
+        return categoryMatch && searchMatch;
+    });
+
+    toonWinkels(gefilterd);
+}
+
+async function laadWinkels() {
+    try {
+        const categoriesResponse = await fetch("/api/get_categories");
+        const categoriesData = await categoriesResponse.json();
+
+        if (categoriesData.status === "success" && categoriesData.data) {
+            categoriesData.data.forEach(c => {
+                categoryMap[c.category_id] = c.category_name;
+            });
         }
+
+        const winkelsResponse = await fetch("/api/get_winkels");
+        const winkelsData = await winkelsResponse.json();
+
+        if (winkelsData.status === "success" && winkelsData.data) {
+            alleWinkels = winkelsData.data;
+
+            if (selectedCategory !== "all" && !categoryButtons.some(btn => btn.dataset.category === selectedCategory)) {
+                selectedCategory = "all";
+            }
+
+            setActiveCategory(selectedCategory);
+            renderFilteredWinkels();
+        }
+    } catch (err) {
+        console.error("Fout:", err);
+    }
+}
+
+if (searchInput) {
+    searchInput.addEventListener("input", function () {
+        searchQuery = this.value;
+        renderFilteredWinkels();
+    });
+}
+
+categoryButtons.forEach(btn => {
+    btn.addEventListener("click", function () {
+        selectedCategory = this.dataset.category || "all";
+        setActiveCategory(selectedCategory);
+        renderFilteredWinkels();
     });
 });
+
+setActiveCategory(selectedCategory);
+laadWinkels();
