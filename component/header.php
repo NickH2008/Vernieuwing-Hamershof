@@ -33,7 +33,7 @@
                     </clipPath>
                 </defs>
             </svg>
-        </button>x
+        </button>
         <div class="menu-logo">
             <a href="/home" aria-label="Ga naar home">
                 <?php include __DIR__ . '/logo_menu_header.php'; ?>
