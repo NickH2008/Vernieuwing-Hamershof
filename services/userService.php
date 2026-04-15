@@ -128,6 +128,16 @@ class UserService
     }
 
     /**
+     * Get user by email (for login)
+     */
+    public function getUserByEmail($email)
+    {
+        $query = "SELECT user_id, username, email, password, role, created_at FROM users WHERE email = :email";
+        $result = $this->db->read($query, [':email' => $email]);
+        return $result ? $result[0] : null;
+    }
+
+    /**
      * Delete user
      */
     public function deleteUser($user_id)

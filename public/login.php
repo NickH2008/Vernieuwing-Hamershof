@@ -17,10 +17,16 @@
         <h1>Welkom terug</h1>
         <p>Log in om toegang te krijgen tot uw account</p>
 
-        <form>
+        <?php if (isset($error)): ?>
+            <div class="error-message">
+                <?php echo htmlspecialchars($error); ?>
+            </div>
+        <?php endif; ?>
+
+        <form method="POST">
             <div class="field">
                 <label for="email">E-mailadres</label>
-                <input type="email" id="email" placeholder="voorbeeld@email.nl" autocomplete="email" />
+                <input type="email" id="email" name="email" placeholder="voorbeeld@email.nl" autocomplete="email" required value="<?php echo isset($_POST['email']) ? htmlspecialchars($_POST['email']) : ''; ?>" />
             </div>
 
             <div class="field">
@@ -28,11 +34,11 @@
                     <label for="password">Wachtwoord</label>
                     <a href="#">Wachtwoord vergeten?</a>
                 </div>
-                <input type="password" id="password" placeholder="••••••••" autocomplete="current-password" />
+                <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required />
             </div>
 
             <div class="remember">
-                <input type="checkbox" id="remember" />
+                <input type="checkbox" id="remember" name="remember" />
                 <label for="remember">Onthoud mij</label>
             </div>
 
