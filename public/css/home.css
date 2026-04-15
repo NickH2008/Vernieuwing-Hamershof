@@ -982,8 +982,11 @@ button,
 }
 
 @media (max-width: 1800px) {
-    .intro-description svg {
-        display: none;
+    .intro-description h1 {
+        font-size: 48px;
+    }
+    .intro-description h2 {
+        font-size: 48px;
     }
 }
 
