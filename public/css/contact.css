@@ -79,9 +79,10 @@
 
 .form-group label {
     display: block;
-    font-weight: 500;
+    font-weight: 600;
     margin-bottom: 0.5rem;
     color: var(--black-color);
+    font-family: var(--title-font);
 }
 
 .form-group input,
