@@ -1,24 +1,30 @@
-#zoek-wrapper{
+#zoek-wrapper {
     display: flex;
-    margin: 2rem 1rem;
-    button{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: var(--title-font);
-        width: 10rem;
-        padding: 0.5rem 1rem;
-        border: 2px solid #111;
-        background: transparent;
-        color: #111;
-        cursor: pointer;
-        transition: background 0.2s, color 0.2s;
-        margin-right: 1rem;
-    }
+    justify-content: flex-start;
+    margin: 2.5rem 7rem 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
 }
 
-#zoeklabel{
-    margin-left: 5rem;
+#zoek-wrapper button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--title-font), sans-serif;
+    width: 11.5rem;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: none;
+    background: #F3F4F6;
+    color: #1E2939;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    margin-right: 0;
+}
+
+#filter-line {
+    color: #E5E7EB;
 }
 
 .btn-bezoek {
@@ -28,7 +34,7 @@
     border: 2px solid #111;
     background: transparent;
     color: #111;
-    font-family: var(--title-font);
+    font-family: var(--title-font), sans-serif;
     font-size: 13px;
     cursor: pointer;
     transition: background 0.2s, color 0.2s;
@@ -40,20 +46,23 @@
     color: white;
 }
 
-#searchInput{
-    padding: 0.5rem 1rem;
-    width: 30%;
-    border: 2px solid #111;
+#searchInput {
+    display: block;
+    padding: 0.75rem 1rem;
+    width: min(100%, 38rem);
+    max-width: 38rem;
+    border: 2px solid #D1D5DC;
     background: transparent;
     color: #111;
-    font-family: var(--body-font);
-    margin-left: 1rem;
+    font-family: var(--body-font), sans-serif;
+    font-size: 1rem;
+    margin: 0 7rem;
     text-align: left;
 }
 
 #zoek-wrapper button.active {
-    background: #111;
-    color: white;
+    background: #000000;
+    color: #FFFFFF;
 }
 
 .grid {
@@ -71,10 +80,10 @@
     list-style: none;
 }
 
-#logo_img{
-    width:50px;
-    height:50px;
-    object-fit:contain;
+#logo_img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
     position: relative;
     left: 100%;
 }
@@ -103,7 +112,9 @@
     justify-content: center;
 }
 
-.card-body { padding: 14px 16px; }
+.card-body {
+    padding: 14px 16px;
+}
 
 .card-name {
     font-size: 15px;
@@ -205,7 +216,9 @@
     border-bottom: 0.5px solid #e5e7eb;
 }
 
-.detail-info-row:last-child { border-bottom: none; }
+.detail-info-row:last-child {
+    border-bottom: none;
+}
 
 .detail-info-label {
     color: #6b7280;
@@ -217,7 +230,9 @@
     text-decoration: none;
 }
 
-.detail-info-row a:hover { text-decoration: underline; }
+.detail-info-row a:hover {
+    text-decoration: underline;
+}
 
 .detail-fotos {
     display: flex;
@@ -242,7 +257,9 @@
     font-size: 13px;
 }
 
-.tijd-row:last-child { border-bottom: none; }
+.tijd-row:last-child {
+    border-bottom: none;
+}
 
 .tijd-dag {
     width: 90px;
@@ -266,7 +283,9 @@
     width: 100px;
 }
 
-.tijd-sep { color: #6b7280; }
+.tijd-sep {
+    color: #6b7280;
+}
 
 .gesloten-label {
     margin-left: auto;
@@ -276,4 +295,33 @@
     font-size: 12px;
     color: #6b7280;
     cursor: pointer;
+}
+
+.winkels-hero {
+    width: 100vw;
+    min-height: 30vh;
+    margin: 10rem calc(50% - 50vw);
+    padding: 2.5rem 1.5rem;
+    background-color: #F9FAFB;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.winkels-hero h1 {
+    margin: 0 0 1.25rem;
+    color: #000;
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 1;
+}
+
+.winkels-hero p {
+    margin: 0;
+    max-width: 70rem;
+    color: #1E2939;
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    line-height: 1.4;
 }

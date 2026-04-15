@@ -19,7 +19,7 @@
     <div class="page-title-container">
         <h1>404</h1>
         <p>Pagina niet gevonden.</p>
-        <a href="home.php">Terug naar home</a>
+        <a href="/home">Terug naar home</a>
     </div>
 
 </main>
