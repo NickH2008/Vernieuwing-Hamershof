@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const selectElement = document.getElementById("category_id");
 
     if (selectElement) { // ← alleen uitvoeren als het element bestaat
-        fetch("/api/get_categories")
+        fetch("../api/get_categories")
             .then(res => res.json())
             .then(data => {
                 if (data.status === "success" && data.data) {
@@ -14,9 +14,14 @@ document.addEventListener("DOMContentLoaded", function() {
                         option.textContent = category.category_name;
                         selectElement.appendChild(option);
                     });
+                } else {
+                    selectElement.innerHTML = '<option value="">Geen categorieen gevonden</option>';
                 }
             })
-            .catch(err => console.error("Error loading categories:", err));
+            .catch(err => {
+                console.error("Error loading categories:", err);
+                selectElement.innerHTML = '<option value="">Kon categorieen niet laden</option>';
+            });
     }
 });
 
@@ -69,7 +74,7 @@ function getOpeningstijdenData() {
 // Standaard laden bij nieuwe winkel
 buildOpeningstijdenUI();
 
-fetch("/api/get_fotos")
+fetch("../api/get_fotos")
     .then(res => res.json())
     .then(data => {
         if (data.status === "success" && data.data) {
@@ -87,10 +92,14 @@ fetch("/api/get_fotos")
         }
     })
     .catch(err => console.error("Error loading fotos:", err));
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
 registerForm.addEventListener("submit", function(e) {
     e.preventDefault();
 
-    fetch("/winkels/create", {
+    fetch("../winkels/create", {
         method: "POST",
         body: new FormData(this)
     })
@@ -98,14 +107,14 @@ registerForm.addEventListener("submit", function(e) {
         .then(data => {
             if (data.status === "success") {
                 // Haal winkel_id op via naam (of geef het terug vanuit je API)
-                return fetch("/api/get_winkels")
+                return fetch("../api/get_winkels")
                     .then(r => r.json())
                     .then(d => {
                         const naam = document.getElementById('winkel_name').value;
                         const winkel = d.data.find(w => w.winkel_name === naam);
                         if (!winkel) return;
 
-                        return fetch("/api/save_openingstijden", {
+                        return fetch("../api/save_openingstijden", {
                             method: "POST",
                             headers: { "Content-Type": "application/json" },
                             body: JSON.stringify({
@@ -125,3 +134,4 @@ registerForm.addEventListener("submit", function(e) {
         })
         .catch(err => console.error("Fout:", err));
 });
+}
