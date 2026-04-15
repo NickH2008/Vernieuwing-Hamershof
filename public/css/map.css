@@ -19,3 +19,27 @@ area{
 .col-sm-4 {
     width: 33.33333333%;
 }
+.shop-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-rows: repeat(30, auto); /* ✅ 控制每列数量 */
+    grid-auto-flow: column;
+
+    column-gap: 2rem;
+    width: 90%;
+    max-width: 1300px;
+}
+
+.shop-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+}
+
+.shop-list .number {
+    color: #999;
+    text-align: right;
+}

@@ -577,6 +577,108 @@
             />
         </map>
     </div>
+    <ul class="shop-list">
+        <li><span class="name">Drankenspeciaalzaak MITRA</span><span class="number">1</span></li>
+
+        <li><span class="name">SNS</span><span class="number">2</span></li>
+        <li><span class="name">The Travel Company</span><span class="number">2</span></li>
+
+        <li><span class="name">Dier &amp; Beijer</span><span class="number">3</span></li>
+
+        <li><span class="name">Adam schaar</span><span class="number">4</span></li>
+
+        <li><span class="name">Wibra</span><span class="number">5</span></li>
+
+        <li><span class="name">Chérie Lingerie &amp; Bodywear</span><span class="number">6</span></li>
+
+        <li><span class="name">Baas Optiek</span><span class="number">7</span></li>
+
+        <li><span class="name">de Broekenwinkel</span><span class="number">8</span></li>
+
+        <li><span class="name">Top1Toys Leusden</span><span class="number">9</span></li>
+
+        <li><span class="name">Marskramer Leusden</span><span class="number">10</span></li>
+        <li><span class="name">B&amp;B Kitchen</span><span class="number">10a</span></li>
+
+        <li><span class="name">De Korf</span><span class="number">111</span></li>
+        <li><span class="name">Theater De Tuin</span><span class="number">112</span></li>
+        <li><span class="name">Fietsen van Greefhorst</span><span class="number">113</span></li>
+
+        <li><span class="name">Kippie Leusden</span><span class="number">12</span></li>
+        <li><span class="name">Jumbo Wahle De Hamershof Leusden</span><span class="number">13</span></li>
+        <li><span class="name">Multivlaai</span><span class="number">14</span></li>
+        <li><span class="name">Ru-Vis Uw Visspecialist</span><span class="number">15</span></li>
+        <li><span class="name">Gall &amp; Gall</span><span class="number">19</span></li>
+
+        <li><span class="name">Hizi Hair</span><span class="number">20</span></li>
+        <li><span class="name">van Dal Mannenmode</span><span class="number">21</span></li>
+        <li><span class="name">Bakkerij Niessen</span><span class="number">23</span></li>
+        <li><span class="name">Leusder Doner Kebab</span><span class="number">24</span></li>
+        <li><span class="name">Brasserie de Buurman</span><span class="number">25</span></li>
+        <li><span class="name">Kapsalon Own look</span><span class="number">26</span></li>
+        <li><span class="name">Primera</span><span class="number">27 &amp; 28</span></li>
+        <li><span class="name">Eye Wish Groeneveld</span><span class="number">29</span></li>
+
+        <li><span class="name">Van Beest Bloemen en Planten</span><span class="number">31</span></li>
+        <li><span class="name">Hans Anders</span><span class="number">32</span></li>
+        <li><span class="name">Bike Drive</span><span class="number">33</span></li>
+
+        <li><span class="name">Brasserie Bij Vallery</span><span class="number">38</span></li>
+
+        <li><span class="name">Herenkapper Willem van Someren</span><span class="number">40</span></li>
+        <li><span class="name">Melody Mode</span><span class="number">41</span></li>
+        <li><span class="name">MS mode</span><span class="number">42</span></li>
+        <li><span class="name">Rosetta Boekhandel</span><span class="number">43</span></li>
+        <li><span class="name">Fayters</span><span class="number">44</span></li>
+        <li><span class="name">Goudreinet</span><span class="number">45</span></li>
+        <li><span class="name">Kaaszaak van Leusden</span><span class="number">47</span></li>
+        <li><span class="name">Wereldwinkel</span><span class="number">48</span></li>
+        <li><span class="name">Pour Vous Parfumerie | Conny Robbemond</span><span class="number">49</span></li>
+
+        <li><span class="name">Kruiden &amp; Zo</span><span class="number">51</span></li>
+        <li><span class="name">Jola Mode</span><span class="number">52</span></li>
+        <li><span class="name">iSushi Shop</span><span class="number">53</span></li>
+        <li><span class="name">Bella Venezia 2</span><span class="number">54</span></li>
+        <li><span class="name">Dental Clinics Leusden</span><span class="number">56</span></li>
+        <li><span class="name">Leusden Natuurlijk</span><span class="number">57</span></li>
+        <li><span class="name">Pets Place</span><span class="number">58</span></li>
+        <li><span class="name">Lekkerman</span><span class="number">59</span></li>
+
+        <li><span class="name">Albert Heijn</span><span class="number">60</span></li>
+        <li><span class="name">Het panterhuis</span><span class="number">61</span></li>
+        <li><span class="name">Shoeby</span><span class="number">62</span></li>
+        <li><span class="name">HEMA</span><span class="number">63</span></li>
+        <li><span class="name">De Bibliotheek</span><span class="number">64</span></li>
+        <li><span class="name">Vers Bakkerij Leusden</span><span class="number">65</span></li>
+        <li><span class="name">Smartphonereparaties Leusden</span><span class="number">66</span></li>
+        <li><span class="name">Slagerij &amp; Partyservice Gelderblom</span><span class="number">67</span></li>
+        <li><span class="name">Pouls</span><span class="number">68</span></li>
+        <li><span class="name">Wim Teunissen Juweliers</span><span class="number">69</span></li>
+
+        <li><span class="name">Barbershop de Knipkoning</span><span class="number">70</span></li>
+        <li><span class="name">OKE Mobiel en Mode accessoires</span><span class="number">71</span></li>
+        <li><span class="name">The Cryo Lounge</span><span class="number">72</span></li>
+        <li><span class="name">Het Lakhuis</span><span class="number">74</span></li>
+        <li><span class="name">Happy Supermarkt</span><span class="number">75</span></li>
+        <li><span class="name">Fotografie Jan Verhoeff</span><span class="number">76</span></li>
+        <li><span class="name">Apotheek De Hamershof</span><span class="number">77</span></li>
+        <li><span class="name">Symphony</span><span class="number">78</span></li>
+        <li><span class="name">Etos</span><span class="number">79</span></li>
+
+        <li><span class="name">Baronyan Juweliers</span><span class="number">80</span></li>
+        <li><span class="name">Studio Jill</span><span class="number">81</span></li>
+        <li><span class="name">Schoonenberg Hoorcomfort</span><span class="number">82</span></li>
+        <li><span class="name">Zeeman</span><span class="number">83</span></li>
+        <li><span class="name">Kruidvat</span><span class="number">85</span></li>
+        <li><span class="name">Pearle</span><span class="number">87</span></li>
+        <li><span class="name">Bruna</span><span class="number">88</span></li>
+        <li><span class="name">Boni</span><span class="number">90</span></li>
+        <li><span class="name">Chiropractie Leusden</span><span class="number">94</span></li>
+        <li><span class="name">Koopjesfietsen.nl</span><span class="number">95</span></li>
+        <li><span class="name">L'ans Fashion</span><span class="number">96</span></li>
+        <li><span class="name">Perfect Hair Studio</span><span class="number">98</span></li>
+    </ul>
+
 
 
 </main>
