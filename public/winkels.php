@@ -15,16 +15,14 @@
 <body>
 <?php include_once __DIR__ . '/../component/header.php'; ?>
 
-<!-- tijdelijke link -->
+<!-- tijdelijke link  http://hamershof.local/admin/admin.php  -->
 <br>
 <br>
 <br>
 <br>
 <br>
 
-<a href="/admin/admin.php" aria-label="Open admin pagina">Admin</a>
-<h1>hoi</h1>
-<label for="searchInput">Zoek een winkel</label>
+<label for="searchInput" id="zoeklabel">Zoek een winkel</label>
 <input type="text" id="searchInput" placeholder="Zoek een winkel">
 <div id="zoek-wrapper">
     <button data-category="all">alle winkels</button>
