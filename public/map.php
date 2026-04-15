@@ -26,7 +26,7 @@
                 usemap="#plattegrond"
                 id="plattegrond-image"
                 alt="Plattegrond">
-        <svg id="svg-overlay" xmlns="http://www.w3.org/2000/svg"></svg>
+<!--        <svg id="svg-overlay" xmlns="http://www.w3.org/2000/svg"></svg>-->
         <map name="plattegrond">
             <area title="Mitra" shape="rect"
                   coords="274,524,328,570" id="location-373"
