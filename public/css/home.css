@@ -264,12 +264,14 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .view-all-shops-btn {
+    display: inline-block;
     background-color: black;
     color: white;
     border: none;
     margin-top: 2.5rem;
     padding: 1rem 2rem;
     font-family: var(--title-font), sans-serif;
+    text-decoration: none;
 }
 
 .featured-shops{
@@ -481,6 +483,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .view-all-events-btn {
+    display: inline-block;
     margin-top: 3rem;
     padding: 1rem 2rem;
     border: none;
@@ -488,6 +491,7 @@ h1, h2, h3, h4, h5, h6 {
     color: white;
     font-family: var(--title-font), sans-serif;
     font-size: 1rem;
+    text-decoration: none;
 }
 
 .home-info-section {
@@ -655,6 +659,7 @@ button,
 }
 
 .home-footer__cta {
+    display: inline-block;
     margin-top: 0.4rem;
     padding: 0.95rem 2.2rem;
     border: none;
@@ -663,6 +668,7 @@ button,
     font-family: var(--title-font), sans-serif;
     font-size: 1.05rem;
     cursor: pointer;
+    text-decoration: none;
 }
 
 .home-footer__fineprint {

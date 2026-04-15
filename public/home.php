@@ -160,9 +160,9 @@
         </div>
     </div>
 
-    <button class="view-all-shops-btn">
+    <a class="view-all-shops-btn" href="/winkels">
         Bekijk alle winkels
-    </button>
+    </a>
 </div>
 
 <div class="events-section">
@@ -242,9 +242,9 @@
         </div>
     </div>
 
-    <button class="view-all-events-btn">
+    <a class="view-all-events-btn" href="/evenementen">
         Bekijk Alle Evenementen
-    </button>
+    </a>
 </div>
 
 <div class="home-info-section">
@@ -355,7 +355,7 @@
     <h1 class="home-footer__title">Blijf op de Hoogte</h1>
     <p class="home-footer__lead">Schrijf je in voor onze nieuwsbrief en ontvang de nieuwste aanbiedingen, evenementen en<br>
         nieuws direct in je inbox.</p>
-    <button class="home-footer__cta">Inschrijven</button>
+    <a class="home-footer__cta" href="/contact">Inschrijven</a>
     <p class="home-footer__fineprint">Je kunt je op elk moment uitschrijven. We respecteren je privacy.</p>
 </div>
 
