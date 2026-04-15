@@ -54,22 +54,22 @@ function toonWinkels(winkels) {
         const desc = w.description || "";
 
         li.innerHTML = `
-            ${coverHTML}
-            <div class="card-body">
-                ${logoSrc ? `<img src="${logoSrc}" class="logo-img" alt="logo van ${w.winkel_name}">` : ""}
-                <p class="card-name">${w.winkel_name}</p>
-                <span class="card-category">${catName}</span>
-                <button class="btn btn-primary btn-lg btn-block" type="button"></button>
-                ${desc ? `<p class="card-desc">${desc}</p>` : ""}
-            </div>
-        `;
+    ${coverHTML}
+    <div class="card-body">
+        ${logoSrc ? `<img src="${logoSrc}" class="logo-img" alt="logo van ${w.winkel_name}">` : ""}
+        <p class="card-name">${w.winkel_name}</p>
+        <span class="card-category">${catName}</span>
+        ${desc ? `<p class="card-desc">${desc}</p>` : ""}
+        <a href="/winkel/${w.winkel_id}" class="btn-bezoek">Bekijk winkel →</a>
+    </div>
+`;
 
         list.appendChild(li);
     });
 }
 
 document.querySelectorAll("#zoek-wrapper button").forEach(btn => {
-    btn.addEventListener("click", function() {
+    btn.addEventListener("click", function () {
         const cat = this.dataset.category;
 
         document.querySelectorAll("#zoek-wrapper button").forEach(b => b.classList.remove("active"));

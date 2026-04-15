@@ -11,7 +11,52 @@ class winkelsController
         $router->get('/api/get_winkels', [$this, 'get_winkels']);
         $router->get('/api/get_categories', [$this, 'get_categories']);
         $router->get('/api/get_fotos', [$this, 'get_fotos']);
+        $router->get('/winkel/{id}', [$this, 'winkel_detail']);
+        $router->get('/api/get_winkel/{id}', [$this, 'get_winkel_detail']);
         $this->db = new databaseController();
+    }
+
+    public function get_winkel_detail($id)
+    {
+        header("Content-Type: application/json");
+
+        $sql = "SELECT w.*, wc.category_name, GROUP_CONCAT(wi.image_path) as fotos
+            FROM winkels w
+            LEFT JOIN winkel_categories wc ON w.category_id = wc.category_id
+            LEFT JOIN winkel_images wi ON w.winkel_id = wi.winkel_id
+            WHERE w.winkel_id = ?
+            GROUP BY w.winkel_id";
+        $result = $this->db->read($sql, [$id]);
+
+        if (empty($result)) {
+            echo json_encode(["status" => "error", "message" => "Niet gevonden"]);
+            return;
+        }
+
+        echo json_encode(["status" => "success", "data" => $result[0]]);
+    }
+
+    public function winkel_detail($id)
+    {
+        $sql = "SELECT w.*, GROUP_CONCAT(wi.image_path) as fotos 
+            FROM winkels w 
+            LEFT JOIN winkel_images wi ON w.winkel_id = wi.winkel_id 
+            WHERE w.winkel_id = ?
+            GROUP BY w.winkel_id";
+        $winkel = $this->db->read($sql, [$id]);
+
+        if (empty($winkel)) {
+            http_response_code(404);
+            echo "Winkel niet gevonden";
+            return;
+        }
+
+        $winkel = $winkel[0];
+        $catSql = "SELECT category_name FROM winkel_categories WHERE category_id = ?";
+        $cat = $this->db->read($catSql, [$winkel['category_id']]);
+        $winkel['category_name'] = $cat[0]['category_name'] ?? 'Onbekend';
+
+        require __DIR__ . '/../public/winkel_detail.php';
     }
 
     public function index()
