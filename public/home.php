@@ -165,6 +165,186 @@
     </button>
 </div>
 
+<div class="events-section">
+    <h1 class="events-title">Evenementen</h1>
+    <p class="events-description">Er is altijd iets te beleven bij Hamershof. Bekijk onze aankomende evenementen en markeer uw agenda.</p>
+    <div class="events-grid">
+        <div class="event-box">
+            <div class="event-box-date">
+                <p class="event-date-month">Maart</p>
+                <p class="event-date-day">12</p>
+            </div>
+            <img src="/public/assets/shop3.png" alt="Lente Fashion Show">
+            <h2 class="event-title">Lente Fashion Show</h2>
+            <p class="event-description">Bekijk de nieuwste lentetrends tijdens onze exclusieve fashion show met lokale ontwerpers.</p>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p class="event-time">14:00 - 17:00</p>
+            </div>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C15.5 17.5 19 14.4 19 10.5C19 6.91015 15.866 4 12 4C8.13401 4 5 6.91015 5 10.5C5 14.4 8.5 17.5 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <p class="event-location">Centrale Plaza</p>
+            </div>
+        </div>
+
+        <div class="event-box">
+            <div class="event-box-date">
+                <p class="event-date-month">April</p>
+                <p class="event-date-day">06</p>
+            </div>
+            <img src="/public/assets/shop2.png" alt="Proefmarkt op het plein">
+            <h2 class="event-title">Proefmarkt op het Plein</h2>
+            <p class="event-description">Proef lokale smaken, ontdek nieuwe ondernemers en geniet van live muziek in het centrum.</p>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p class="event-time">11:00 - 16:00</p>
+            </div>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C15.5 17.5 19 14.4 19 10.5C19 6.91015 15.866 4 12 4C8.13401 4 5 6.91015 5 10.5C5 14.4 8.5 17.5 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <p class="event-location">Hamershof Marktplein</p>
+            </div>
+        </div>
+
+        <div class="event-box">
+            <div class="event-box-date">
+                <p class="event-date-month">Mei</p>
+                <p class="event-date-day">18</p>
+            </div>
+            <img src="/public/assets/shop1.png" alt="Kids knutselmiddag">
+            <h2 class="event-title">Kids Knutselmiddag</h2>
+            <p class="event-description">Een creatieve middag voor kinderen met workshops, kleuractiviteiten en leuke verrassingen.</p>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p class="event-time">13:30 - 16:30</p>
+            </div>
+            <div class="event-meta-row">
+                <svg class="event-meta-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 21C15.5 17.5 19 14.4 19 10.5C19 6.91015 15.866 4 12 4C8.13401 4 5 6.91015 5 10.5C5 14.4 8.5 17.5 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <p class="event-location">Kids Zone, verdieping 1</p>
+            </div>
+        </div>
+    </div>
+
+    <button class="view-all-events-btn">
+        Bekijk Alle Evenementen
+    </button>
+</div>
+
+<div class="home-info-section">
+    <div class="home-info-column openingstijden-column">
+        <div class="info-title-row">
+            <svg class="info-title-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h2>Openingstijden</h2>
+        </div>
+
+        <div class="info-content-box">
+            <div class="opening-hours-row">
+                <p>Maandag</p>
+                <p>9:00 - 18:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Dinsdag</p>
+                <p>9:00 - 18:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Woensdag</p>
+                <p>9:00 - 18:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Donderdag</p>
+                <p>9:00 - 21:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Vrijdag</p>
+                <p>9:00 - 21:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Zaterdag</p>
+                <p>9:00 - 18:00</p>
+            </div>
+            <div class="opening-hours-row">
+                <p>Zondag</p>
+                <p>12:00 - 17:00</p>
+            </div>
+        </div>
+
+        <p class="opening-hours-note">* Openingstijden kunnen per winkel verschillen. Koopavond op donderdag en vrijdag.</p>
+    </div>
+
+    <div class="home-info-column bereikbaarheid-column">
+        <div class="info-title-row">
+            <svg class="info-title-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21C15.5 17.5 19 14.4 19 10.5C19 6.91015 15.866 4 12 4C8.13401 4 5 6.91015 5 10.5C5 14.4 8.5 17.5 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <h2>Bereikbaarheid</h2>
+        </div>
+
+        <div class="info-content-box bereikbaarheid-box">
+            <div class="reachability-item">
+                <div class="reachability-item-title">
+                    <svg class="reachability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 21C15.5 17.5 19 14.4 19 10.5C19 6.91015 15.866 4 12 4C8.13401 4 5 6.91015 5 10.5C5 14.4 8.5 17.5 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="10.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <h3>Adres</h3>
+                </div>
+                <p>Hamershof 1</p>
+                <p>1234 AB Voorbeeld</p>
+                <p>Nederland</p>
+            </div>
+
+            <div class="reachability-item">
+                <div class="reachability-item-title">
+                    <svg class="reachability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 13V10.5C4 9.11929 5.11929 8 6.5 8H17.5C18.8807 8 20 9.11929 20 10.5V13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 13H18V17C18 18.1046 17.1046 19 16 19H8C6.89543 19 6 18.1046 6 17V13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="8" cy="17" r="1" fill="currentColor"/>
+                        <circle cx="16" cy="17" r="1" fill="currentColor"/>
+                    </svg>
+                    <h3>Parkeren</h3>
+                </div>
+                <p>500+ gratis parkeerplaatsen</p>
+                <p>Eerste 2 uur gratis</p>
+                <p>Daarna €1,50 per uur</p>
+            </div>
+
+            <div class="reachability-item">
+                <div class="reachability-item-title">
+                    <svg class="reachability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 5H11L13 10L10.5 11.5C11.4 13.2 12.8 14.6 14.5 15.5L16 13L21 15V19C21 20.1 20.1 21 19 21C10.7 21 4 14.3 4 6C4 4.9 4.9 4 6 4H7V5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h3>Contact</h3>
+                </div>
+                <p>Tel: 012 - 345 67 89</p>
+                <p>Email: info@hamershof.nl</p>
+            </div>
+        </div>
+
+        <button class="route-plan-btn">Route Plannen</button>
+    </div>
+</div>
+
 
 <div class="home-footer">
     <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
