@@ -51,6 +51,7 @@
                 <li><a href="agenda">Agenda</a></li>
                 <li><a href="winkels">Winkels</a></li>
                 <li><a href="evenementen">Evenementen</a></li>
+                <li><a href="bezoekons">Bezoek ons</a></li>
                 <li><a href="contact">Contact</a></li>
             </ul>
         </nav>
