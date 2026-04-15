@@ -217,7 +217,7 @@ CREATE TABLE IF NOT EXISTS winkel_openingstijden (
     FOREIGN KEY (winkel_id) REFERENCES winkels(winkel_id) ON DELETE CASCADE
     );
 
-CREATE TABLE `winkel_categories` (
+CREATE TABLE IF NOT EXISTS `winkel_categories` (
                                      `category_id` int NOT NULL,
                                      `category_name` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
