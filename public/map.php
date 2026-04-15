@@ -17,7 +17,7 @@
 <main>
     <div class="page-title-container">
         <h1>Plattegrond</h1>
-        <p>Oeps! De pagina die je zoekt bestaat niet.</p>
+        <p>Ontdek waar al onze winkels zich bevinden in De Hamershof</p>
     </div>
 
     <div class="map-container">
