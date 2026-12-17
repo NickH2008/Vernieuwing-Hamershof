@@ -13,9 +13,9 @@ The repository is organized into several components:
     admin/ – Administration-related functionality.
 
     component/ – Reusable application components.
-
+    
     config/ – Application configuration.
-
+    
     controllers/ – Handles incoming requests and application logic.
 
     database/ – Database-related functionality.
@@ -41,3 +41,11 @@ Technologies
 Development
 
 Working on this project provides experience with backend development, custom routing, reusable components, and organizing a larger PHP application.
+
+Made By:
+
+    Nick
+    Mohammed
+    Daan
+    Colin
+    Yoseph
